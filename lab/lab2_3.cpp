@@ -6,7 +6,7 @@
 #include <stdio.h>
 #include <unistd.h>
 #include <stdlib.h> // for exit()
-#include <wait.h>   // for wait()
+#include <sys/wait.h>   // for wait()
 #include <sys/shm.h>
 #include <sys/stat.h>
 #include <sys/ipc.h>

@@ -5,7 +5,7 @@
 
 int a;
 thread_local int b;
-void *threadFunction(void *selector);
+void *threadFunction();
 
 int main(void){
 	pthread_t tid[4];		// Thread ID
